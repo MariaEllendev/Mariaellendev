@@ -6,7 +6,7 @@
   
   🖥️ Desenvolvedora Front-End
   em formação no curso Técnico de Informática para Internet. 
-  Construindo a web com HTML, CSS e JS e com base em lógica de programação adquirida no Scratch.
+  Construindo a web com HTML, CSS e JS e com base em lógica de programação de computadores adquirida no Scratch.
 </div>
 
 <div style="display: inline_block">
